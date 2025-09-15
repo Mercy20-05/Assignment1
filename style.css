@@ -1,0 +1,220 @@
+/* Resume Layout */
+.resume-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.resume-header {
+  text-align: center;
+  border-bottom: 2px solid #ddd;
+  margin-bottom: 20px;
+}
+
+.resume-content {
+  display: flex;
+  gap: 30px;
+}
+
+.resume-left {
+  width: 30%;
+  background: #f7f7f7;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.resume-box {
+  margin-bottom: 20px;
+}
+
+.resume-box h2 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #ddd;
+}
+
+.resume-box ul {
+  list-style: none;
+  padding-left: 10px;
+}
+
+.resume-box ul li {
+  margin-bottom: 5px;
+}
+
+.resume-right {
+  width: 70%;
+}
+
+.resume-right section {
+  margin-bottom: 20px;
+}
+
+.resume-right h2 {
+  font-size: 1.3rem;
+  color: #2575fc;
+  border-bottom: 2px solid #eee;
+  margin-bottom: 10px;
+  padding-bottom: 5px;
+}
+
+/* Bio Data Layout */
+.biodata-container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  height: 80vh;
+  overflow-y: scroll;
+}
+
+.biodata-container h1 {
+  text-align: center;
+  color: #ff5722;
+  margin-bottom: 20px;
+}
+
+.biodata-container table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.biodata-container th,
+.biodata-container td {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.biodata-container th {
+  width: 40%;
+  color: #444;
+}
+/* General Styling */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  color: #333;
+}
+
+/* Home Page */
+.home .container {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 1.2rem;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.btn {
+  padding: 15px 30px;
+  background: #fff;
+  color: #444;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.btn:hover {
+  background: #444;
+  color: #fff;
+}
+
+/* Resume Page */
+.resume-page .resume-container {
+  max-width: 800px;
+  margin: 50px auto;
+  background: #fff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.resume-container header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.resume-container h1 {
+  margin: 0;
+  color: #2575fc;
+}
+
+.resume-section {
+  margin-bottom: 20px;
+}
+
+.resume-section h2 {
+  color: #6a11cb;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+
+/* Bio Data Page */
+.biodata-page .biodata-container {
+  max-width: 600px;
+  margin: 50px auto;
+  background: #fff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.biodata-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #ff5722;
+}
+
+.biodata-container table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.biodata-container th,
+.biodata-container td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.biodata-container th {
+  width: 40%;
+  color: #555;
+}
+
+.back-btn {
+  text-align: center;
+  margin-top: 20px;
+}
+#bio-body{
+    max-width: 1100px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
